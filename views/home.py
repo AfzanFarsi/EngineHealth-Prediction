@@ -5,7 +5,7 @@ from src import app_data, ui
 
 st.markdown("""
 <div class='eh-hero'>
-  <div class='eh-eyebrow'>Condition-based maintenance · SIH26054</div>
+  <div class='eh-eyebrow'>Condition-based maintenance </div>
   <h1>Know your engine's <span class='eh-grad'>remaining life</span> before it matters.</h1>
   <p class='eh-lead'>EngineHealth turns engine sensor time-series into a predicted Remaining Useful Life (RUL),
   a health category and a maintenance recommendation, with every prediction explained, so maintenance can move

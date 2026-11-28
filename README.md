@@ -1,6 +1,6 @@
 # EngineHealth: AI-Powered Engine Health Monitoring & Predictive Maintenance
 
-**INT395 Supervised Learning · CA1 project · SIH26054 "EngineHealth - Aero Piston Engine Fault Prediction"**
+**INT395 Supervised Learning · CA1 project · "EngineHealth - Aero Piston Engine Fault Prediction"**
 
 EngineHealth predicts the **Remaining Useful Life (RUL)** of an engine from its sensor time-series, flags engines that are
 close to failure, explains every prediction, and presents everything in a Streamlit website.
