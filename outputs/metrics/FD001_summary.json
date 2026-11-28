@@ -1,0 +1,100 @@
+{
+  "subset": "FD001",
+  "conditions": 1,
+  "fault_modes": "HPC degradation",
+  "train_engines": 100,
+  "test_engines": 100,
+  "train_rows": 20631,
+  "test_rows": 13096,
+  "n_features": 57,
+  "sensors_kept": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ],
+  "sensors_dropped_constant": [
+    "s1",
+    "s5",
+    "s6",
+    "s10",
+    "s16",
+    "s18",
+    "s19"
+  ],
+  "sensors_dropped_weak": [],
+  "best_model": "Random Forest",
+  "best_tree_model_for_shap": "Random Forest",
+  "validation_best": {
+    "model": "Random Forest",
+    "MAE": 9.802782527173102,
+    "RMSE": 14.5144914002703,
+    "R2": 0.8789386690071062,
+    "fit_seconds": 5.4
+  },
+  "test_best": {
+    "model": "Random Forest",
+    "official_MAE": 13.534959171540867,
+    "official_RMSE": 18.63104615471079,
+    "official_R2": 0.7989912609388898,
+    "official_NASA_score": 667.7444556808745,
+    "all_cycles_MAE": 10.196323669538323,
+    "all_cycles_RMSE": 15.88707702234671,
+    "all_cycles_R2": 0.6681632193921111
+  },
+  "baseline_mean_predictor": {
+    "validation_RMSE": 41.72082538935907,
+    "test_RMSE": 43.06703554245684
+  },
+  "residual_interval": {
+    "low": -22.209786225526162,
+    "high": 13.981731462279315,
+    "coverage": 0.8
+  },
+  "classification": {
+    "best_model": "Gradient Boosting",
+    "threshold_cycles": 30,
+    "positive_rate_train": 0.15025931850128446,
+    "validation": {
+      "model": "Gradient Boosting",
+      "Accuracy": 0.9552825552825552,
+      "Precision": 0.8201754385964912,
+      "Recall": 0.9048387096774193,
+      "F1": 0.8604294478527608,
+      "ROC_AUC": 0.9897428705002338,
+      "TN": 3327,
+      "FP": 123,
+      "FN": 59,
+      "TP": 561,
+      "fit_seconds": 5.8
+    },
+    "test_all_cycles": {
+      "model": "Gradient Boosting",
+      "evaluation": "all test cycles",
+      "n": 13096,
+      "positives": 332,
+      "Accuracy": 0.9851099572388515,
+      "Precision": 0.7020648967551623,
+      "Recall": 0.7168674698795181,
+      "F1": 0.7093889716840537,
+      "ROC_AUC": 0.9888039308597599,
+      "TN": 12663,
+      "FP": 101,
+      "FN": 94,
+      "TP": 238
+    }
+  },
+  "rul_cap": 125,
+  "fault_threshold": 30,
+  "total_minutes": 1.5
+}

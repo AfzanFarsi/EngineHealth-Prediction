@@ -1,0 +1,4 @@
+model,method,best_params,cv_rmse_train_engines,val_rmse_default,val_rmse_tuned
+Ridge Regression,GridSearchCV,"{""model__alpha"": 1000}",20.69,17.216,17.329
+Random Forest,RandomizedSearchCV,"{""min_samples_leaf"": 5, ""max_features"": 0.3, ""max_depth"": 14}",16.876,14.835,14.514
+Gradient Boosting,RandomizedSearchCV,"{""min_samples_leaf"": 50, ""max_leaf_nodes"": 15, ""max_iter"": 250, ""learning_rate"": 0.03}",16.973,15.441,14.91
