@@ -24,8 +24,8 @@ with st.sidebar:
     else:
         st.warning("No trained models found yet.")
     st.divider()
-    st.caption("Proxy dataset: NASA C-MAPSS simulates **turbofan** degradation and is used here as an open "
-               "stand-in for piston-engine telemetry.")
+    # st.caption("Proxy dataset: NASA C-MAPSS simulates **turbofan** degradation and is used here as an open "
+    #            "stand-in for piston-engine telemetry.")
 
 pages = {
     "": [st.Page("views/home.py", title="Home", icon=":material/home:", default=True)],
